@@ -5,22 +5,22 @@ title: GitHub TopStar
 
 # GitHub TopStar 排行榜
 
-> 最后更新: 2026-11-30 09:48 UTC
+> 最后更新: 2026-12-01 17:21 UTC
 
 ## 今日 Star 飙升 TOP 10
 
 | # | 项目 | 语言 | 今日 Star | 总 Star | 简介 |
 |---|------|------|----------|---------|------|
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | +1221 | 29.2k | A Claude Code skill bundle for bug hu... |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +826 | 330.2k | An agentic skills framework & softwar... |
-| 3 | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | Shell | +715 | 9.4k | Avoid common App Store and Google Pla... |
-| 4 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | +655 | 213.3k | Knowledge infrastructure to make your... |
-| 5 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | +622 | 68.5k | "CLI-Anything: Making ALL Software Ag... |
-| 6 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | Python | +614 | 21.5k | The only downloader you need. 下载器的集大成者。 |
-| 7 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | Python | +557 | 19.0k | AutoClip｜The open-source OpusClip alt... |
-| 8 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Python | +552 | 77.8k | AI agent skill that researches any to... |
-| 9 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | HTML | +530 | 75.8k | Editorial diagram design for Claude C... |
-| 10 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | TypeScript | +458 | 80.6k | There can be more than Notion and Mir... |
+| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | +1590 | 31.3k | A Claude Code skill bundle for bug hu... |
+| 2 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +1020 | 331.5k | An agentic skills framework & softwar... |
+| 3 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | HTML | +893 | 77.0k | Editorial diagram design for Claude C... |
+| 4 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | Python | +826 | 22.6k | The only downloader you need. 下载器的集大成者。 |
+| 5 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | +814 | 214.3k | Firecrawl is the knowledge infrastruc... |
+| 6 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | Python | +796 | 20.1k | AutoClip｜The open-source OpusClip alt... |
+| 7 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Python | +754 | 78.7k | AI agent skill that researches any to... |
+| 8 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | +696 | 74.2k | 🧠 两小时从 0 训出你的 64M 大模型。Train your own ... |
+| 9 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | +617 | 69.3k | "CLI-Anything: Making ALL Software Ag... |
+| 10 | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | Shell | +569 | 10.1k | Avoid common App Store and Google Pla... |
 
 
 [查看完整每日榜单 →](daily/)
@@ -31,16 +31,16 @@ title: GitHub TopStar
 
 | # | 项目 | 语言 | 今日 Star | 简介 |
 |---|------|------|----------|------|
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | +1221 | A Claude Code skill bundle for bug hu... |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +826 | An agentic skills framework & softwar... |
-| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | +622 | "CLI-Anything: Making ALL Software Ag... |
-| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | +353 | 🧠 两小时从 0 训出你的 64M 大模型。Train your own ... |
-| 5 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +175 | Cursor plugin specification and offic... |
-| 6 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | +655 | Knowledge infrastructure to make your... |
-| 7 | [nginx/nginx](https://github.com/nginx/nginx) | C | +94 | The official NGINX Open Source reposi... |
-| 8 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | C++ | +101 | OpenVINO™ is an open source toolkit f... |
-| 9 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | HTML | +530 | Editorial diagram design for Claude C... |
-| 10 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Python | +552 | AI agent skill that researches any to... |
+| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | +1590 | A Claude Code skill bundle for bug hu... |
+| 2 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +1020 | An agentic skills framework & softwar... |
+| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | +617 | "CLI-Anything: Making ALL Software Ag... |
+| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | +696 | 🧠 两小时从 0 训出你的 64M 大模型。Train your own ... |
+| 5 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +231 | Cursor plugin specification and offic... |
+| 6 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | +814 | Firecrawl is the knowledge infrastruc... |
+| 7 | [nginx/nginx](https://github.com/nginx/nginx) | C | +145 | The official NGINX Open Source reposi... |
+| 8 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | C++ | +165 | OpenVINO™ is an open source toolkit f... |
+| 9 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | HTML | +893 | Editorial diagram design for Claude C... |
+| 10 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Python | +754 | AI agent skill that researches any to... |
 
 
 [查看更多 →](trending/)
