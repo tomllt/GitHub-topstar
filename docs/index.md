@@ -5,22 +5,22 @@ title: GitHub TopStar
 
 # GitHub TopStar 排行榜
 
-> 最后更新: 2026-12-04 02:04 UTC
+> 最后更新: 2026-12-05 09:07 UTC
 
 ## 今日 Star 飙升 TOP 10
 
 | # | 项目 | 语言 | 今日 Star | 总 Star | 简介 |
 |---|------|------|----------|---------|------|
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | +1422 | 34.5k | A Claude Code skill bundle for bug hu... |
-| 2 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | +966 | 216.3k | Firecrawl is the knowledge infrastruc... |
-| 3 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +904 | 332.3k | An agentic skills framework & softwar... |
-| 4 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | Python | +833 | 24.3k | The only downloader you need. 下载器的集大成者。 |
-| 5 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | HTML | +759 | 78.6k | Editorial diagram design for Claude C... |
-| 6 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | Python | +694 | 21.6k | AutoClip｜The open-source OpusClip alt... |
-| 7 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Python | +689 | 80.3k | The #1 agentic social search engine. ... |
-| 8 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | +585 | 70.6k | "CLI-Anything: Making ALL Software Ag... |
-| 9 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | +513 | 75.3k | 🧠 两小时从 0 训出你的 64M 大模型。Train your own ... |
-| 10 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | TypeScript | +490 | 16.1k | A library of Agent Skills designed to... |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +694 | 339.9k | Skills for Real Engineers. Straight f... |
+| 2 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | +297 | 20.6k |  |
+| 3 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +279 | 21.7k | Cursor plugin specification and offic... |
+| 4 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | +231 | 17.5k | The Open Standard for Generative UI |
+| 5 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | TypeScript | +215 | 125.3k | TradingAgents: Towards Agentic Financ... |
+| 6 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | +158 | 60.7k | Chrome DevTools for coding agents |
+| 7 | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | Kotlin | +135 | 3.2k | A lightweight, LXC-like container run... |
+| 8 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | +66 | 31.5k | Infisical is the open-source platform... |
+| 9 | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | - | +59 | 21.4k | 🎓 Um caminho para a educação autodida... |
+| 10 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | +49 | 91.1k | Bitcoin Core integration/staging tree |
 
 
 [查看完整每日榜单 →](daily/)
@@ -31,16 +31,16 @@ title: GitHub TopStar
 
 | # | 项目 | 语言 | 今日 Star | 简介 |
 |---|------|------|----------|------|
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | +1422 | A Claude Code skill bundle for bug hu... |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +904 | An agentic skills framework & softwar... |
-| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | +585 | "CLI-Anything: Making ALL Software Ag... |
-| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | +513 | 🧠 两小时从 0 训出你的 64M 大模型。Train your own ... |
-| 5 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +290 | Cursor plugin specification and offic... |
-| 6 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | +966 | Firecrawl is the knowledge infrastruc... |
-| 7 | [nginx/nginx](https://github.com/nginx/nginx) | C | +119 | The official NGINX Open Source reposi... |
-| 8 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | C++ | +126 | OpenVINO™ is an open source toolkit f... |
-| 9 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | HTML | +759 | Editorial diagram design for Claude C... |
-| 10 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Python | +689 | The #1 agentic social search engine. ... |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +694 | Skills for Real Engineers. Straight f... |
+| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | +49 | Bitcoin Core integration/staging tree |
+| 3 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | +231 | The Open Standard for Generative UI |
+| 4 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | +297 |  |
+| 5 | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | - | +59 | 🎓 Um caminho para a educação autodida... |
+| 6 | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | Kotlin | +135 | A lightweight, LXC-like container run... |
+| 7 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +28 | Autonomous Hacking Agent for Red Team |
+| 8 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | +66 | Infisical is the open-source platform... |
+| 9 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +279 | Cursor plugin specification and offic... |
+| 10 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | +158 | Chrome DevTools for coding agents |
 
 
 [查看更多 →](trending/)
