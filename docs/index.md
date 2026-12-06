@@ -5,22 +5,22 @@ title: GitHub TopStar
 
 # GitHub TopStar 排行榜
 
-> 最后更新: 2026-12-05 09:07 UTC
+> 最后更新: 2026-12-06 08:52 UTC
 
 ## 今日 Star 飙升 TOP 10
 
 | # | 项目 | 语言 | 今日 Star | 总 Star | 简介 |
 |---|------|------|----------|---------|------|
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +694 | 339.9k | Skills for Real Engineers. Straight f... |
-| 2 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | +297 | 20.6k |  |
-| 3 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +279 | 21.7k | Cursor plugin specification and offic... |
-| 4 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | +231 | 17.5k | The Open Standard for Generative UI |
-| 5 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | TypeScript | +215 | 125.3k | TradingAgents: Towards Agentic Financ... |
-| 6 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | +158 | 60.7k | Chrome DevTools for coding agents |
-| 7 | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | Kotlin | +135 | 3.2k | A lightweight, LXC-like container run... |
-| 8 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | +66 | 31.5k | Infisical is the open-source platform... |
-| 9 | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | - | +59 | 21.4k | 🎓 Um caminho para a educação autodida... |
-| 10 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | +49 | 91.1k | Bitcoin Core integration/staging tree |
+| 1 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | - | +1600 | 135.2k | A collection of DESIGN.md files analy... |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1125 | 340.8k | Skills for Real Engineers. Straight f... |
+| 3 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | +964 | 18.6k | The Open Standard for Generative UI |
+| 4 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | C++ | +804 | 52.4k | Big AI models on any consumer hardwar... |
+| 5 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | +499 | 32.2k | Infisical is the open-source platform... |
+| 6 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Python | +397 | 77.5k | Use Claude Code, Codex, Antigravity, ... |
+| 7 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | +345 | 61.1k | Chrome DevTools for coding agents |
+| 8 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | +307 | 91.4k | Bitcoin Core integration/staging tree |
+| 9 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +274 | 22.0k | Cursor plugin specification and offic... |
+| 10 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | +181 | 81.4k | Local UI to run and train LLMs and di... |
 
 
 [查看完整每日榜单 →](daily/)
@@ -31,16 +31,16 @@ title: GitHub TopStar
 
 | # | 项目 | 语言 | 今日 Star | 简介 |
 |---|------|------|----------|------|
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +694 | Skills for Real Engineers. Straight f... |
-| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | +49 | Bitcoin Core integration/staging tree |
-| 3 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | +231 | The Open Standard for Generative UI |
-| 4 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | +297 |  |
-| 5 | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | - | +59 | 🎓 Um caminho para a educação autodida... |
-| 6 | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | Kotlin | +135 | A lightweight, LXC-like container run... |
-| 7 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +28 | Autonomous Hacking Agent for Red Team |
-| 8 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | +66 | Infisical is the open-source platform... |
-| 9 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +279 | Cursor plugin specification and offic... |
-| 10 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | +158 | Chrome DevTools for coding agents |
+| 1 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | +499 | Infisical is the open-source platform... |
+| 2 | [jundot/omlx](https://github.com/jundot/omlx) | Python | +81 | LLM inference server with continuous ... |
+| 3 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | +181 | Local UI to run and train LLMs and di... |
+| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1125 | Skills for Real Engineers. Straight f... |
+| 5 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | +307 | Bitcoin Core integration/staging tree |
+| 6 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | C++ | +804 | Big AI models on any consumer hardwar... |
+| 7 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | C++ | +173 | LLM inference in C/C++ |
+| 8 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +274 | Cursor plugin specification and offic... |
+| 9 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | +964 | The Open Standard for Generative UI |
+| 10 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Python | +397 | Use Claude Code, Codex, Antigravity, ... |
 
 
 [查看更多 →](trending/)
