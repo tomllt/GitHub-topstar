@@ -5,22 +5,22 @@ title: GitHub TopStar
 
 # GitHub TopStar 排行榜
 
-> 最后更新: 2026-12-07 09:47 UTC
+> 最后更新: 2026-12-08 11:58 UTC
 
 ## 今日 Star 飙升 TOP 10
 
 | # | 项目 | 语言 | 今日 Star | 总 Star | 简介 |
 |---|------|------|----------|---------|------|
-| 1 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Python | +2723 | 7.8k | Agent skill: design any process, idea... |
-| 2 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | C++ | +1170 | 55.1k | Big AI models on any consumer hardwar... |
-| 3 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | +1056 | 19.9k | The Open Standard for Generative UI |
-| 4 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | +702 | 32.8k | Infisical is the open-source platform... |
-| 5 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | +476 | 81.9k | Local UI to run and train LLMs and di... |
-| 6 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | +427 | 21.7k |  |
-| 7 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | +405 | 61.5k | Chrome DevTools for coding agents |
-| 8 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | TypeScript | +357 | 3.7k | Self-hostable CRM template for WhatsA... |
-| 9 | [jundot/omlx](https://github.com/jundot/omlx) | Python | +306 | 24.9k | LLM inference server with continuous ... |
-| 10 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | C++ | +304 | 3.7k | Local inference engine optimized for ... |
+| 1 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Python | +1704 | 9.6k | Agent skill: design any process, idea... |
+| 2 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Rust | +1416 | 12.4k | Open source inference engine that spr... |
+| 3 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | +1182 | 21.2k | The Open Standard for Generative UI |
+| 4 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +713 | 8.9k | Autonomous Hacking Agent for Red Team |
+| 5 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | C++ | +616 | 4.4k | Local inference engine optimized for ... |
+| 6 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | JavaScript | +576 | 32.5k | Make Any Website your CLI & automate ... |
+| 7 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | +464 | 82.3k | Local UI to run and train LLMs and di... |
+| 8 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | +400 | 62.0k | Chrome DevTools for coding agents |
+| 9 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | +241 | 22.0k |  |
+| 10 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | Python | +219 | 82.1k | Learn AI Engineering! Learn it. Build... |
 
 
 [查看完整每日榜单 →](daily/)
@@ -31,16 +31,16 @@ title: GitHub TopStar
 
 | # | 项目 | 语言 | 今日 Star | 简介 |
 |---|------|------|----------|------|
-| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | C++ | +1170 | Big AI models on any consumer hardwar... |
-| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | +276 | Bitcoin Core integration/staging tree |
-| 3 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | +427 |  |
-| 4 | [jundot/omlx](https://github.com/jundot/omlx) | Python | +306 | LLM inference server with continuous ... |
-| 5 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | C++ | +304 | Local inference engine optimized for ... |
-| 6 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | +702 | Infisical is the open-source platform... |
-| 7 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | +405 | Chrome DevTools for coding agents |
-| 8 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Python | +2723 | Agent skill: design any process, idea... |
-| 9 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | +476 | Local UI to run and train LLMs and di... |
-| 10 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | +1056 | The Open Standard for Generative UI |
+| 1 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | +400 | Chrome DevTools for coding agents |
+| 2 | [helm/helm](https://github.com/helm/helm) | Go | +17 | The Kubernetes Package Manager |
+| 3 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Python | +1704 | Agent skill: design any process, idea... |
+| 4 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | TypeScript | +135 | 🌊 The original agent harness. Deploy ... |
+| 5 | [prettier/prettier](https://github.com/prettier/prettier) | JavaScript | +17 | Prettier is an opinionated code forma... |
+| 6 | [fluxcd/flux2](https://github.com/fluxcd/flux2) | Go | +5 | Open and extensible continuous delive... |
+| 7 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | Python | +219 | Learn AI Engineering! Learn it. Build... |
+| 8 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | +1182 | The Open Standard for Generative UI |
+| 9 | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | Java | +40 | Free and Open Source, Distributed, RE... |
+| 10 | [nodejs/node](https://github.com/nodejs/node) | JavaScript | +79 | Node.js JavaScript runtime ✨🐢🚀✨ |
 
 
 [查看更多 →](trending/)
