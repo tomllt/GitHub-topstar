@@ -5,22 +5,22 @@ title: GitHub TopStar
 
 # GitHub TopStar 排行榜
 
-> 最后更新: 2026-12-11 16:24 UTC
+> 最后更新: 2026-12-12 15:41 UTC
 
 ## 今日 Star 飙升 TOP 10
 
 | # | 项目 | 语言 | 今日 Star | 总 Star | 简介 |
 |---|------|------|----------|---------|------|
-| 1 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | +1555 | 22.8k | AI agents that work in your chats - 让... |
-| 2 | [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | CSS | +1312 | 11.9k | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。Th... |
-| 3 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Python | +1288 | 70.5k | Hindsight: Agent Memory That Learns |
-| 4 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust | +1078 | 5.2k | A GPU-accelerated, open-source UI fra... |
-| 5 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | +673 | 92.8k | Open-source real-time global intellig... |
-| 6 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | JavaScript | +645 | 209.1k | Makes your AI agent think like the la... |
-| 7 | [xtool-org/xtool](https://github.com/xtool-org/xtool) | Swift | +531 | 17.3k | Cross-platform Xcode replacement. Bui... |
-| 8 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +469 | 36.4k | Free, local plugin that keeps tool ou... |
-| 9 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | JavaScript | +453 | 84.7k | A coding-agent skill for multi-phase ... |
-| 10 | [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | TypeScript | +413 | 3.3k | MiniMax Code: Delivering Intelligence... |
+| 1 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | +1638 | 9.4k | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、... |
+| 2 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | +1501 | 38.7k | ARTEX: AI autonomous penetration test... |
+| 3 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | JavaScript | +1418 | 86.0k | A coding-agent skill for multi-phase ... |
+| 4 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +1273 | 37.5k | Free, local plugin that keeps tool ou... |
+| 5 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | JavaScript | +1110 | 210.1k | Makes your AI agent think like the la... |
+| 6 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | +926 | 23.7k | AI agents that work in your chats - 让... |
+| 7 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust | +648 | 5.8k | A GPU-accelerated, open-source UI fra... |
+| 8 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | +608 | 93.3k | Open-source real-time global intellig... |
+| 9 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +336 | 270.9k | The agent that grows with you |
+| 10 | [weave-os/router](https://github.com/weave-os/router) | Go | +293 | 6.2k | Model router for agentic systems. Rou... |
 
 
 [查看完整每日榜单 →](daily/)
@@ -31,16 +31,16 @@ title: GitHub TopStar
 
 | # | 项目 | 语言 | 今日 Star | 简介 |
 |---|------|------|----------|------|
-| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +469 | Free, local plugin that keeps tool ou... |
-| 2 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | JavaScript | +453 | A coding-agent skill for multi-phase ... |
-| 3 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | +1555 | AI agents that work in your chats - 让... |
-| 4 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | +673 | Open-source real-time global intellig... |
-| 5 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | Python | +175 | 数字生命卡兹克开源的 AI Skills 合集 / agent-cast（... |
-| 6 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Python | +1288 | Hindsight: Agent Memory That Learns |
-| 7 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Python | +213 | Salesforce's curated collection of ag... |
-| 8 | [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | TypeScript | +413 | MiniMax Code: Delivering Intelligence... |
-| 9 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | Python | +24 | Private AI agents for highly regulate... |
-| 10 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | JavaScript | +645 | Makes your AI agent think like the la... |
+| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +1273 | Free, local plugin that keeps tool ou... |
+| 2 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust | +648 | A GPU-accelerated, open-source UI fra... |
+| 3 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | +926 | AI agents that work in your chats - 让... |
+| 4 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | +1501 | ARTEX: AI autonomous penetration test... |
+| 5 | [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | Lua | +108 |  |
+| 6 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | JavaScript | +1418 | A coding-agent skill for multi-phase ... |
+| 7 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | +608 | Open-source real-time global intellig... |
+| 8 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | TypeScript | +223 | The open, self-hostable alternative t... |
+| 9 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +336 | The agent that grows with you |
+| 10 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | JavaScript | +1110 | Makes your AI agent think like the la... |
 
 
 [查看更多 →](trending/)
