@@ -5,22 +5,22 @@ title: GitHub TopStar
 
 # GitHub TopStar 排行榜
 
-> 最后更新: 2026-12-12 15:41 UTC
+> 最后更新: 2026-12-13 14:28 UTC
 
 ## 今日 Star 飙升 TOP 10
 
 | # | 项目 | 语言 | 今日 Star | 总 Star | 简介 |
 |---|------|------|----------|---------|------|
-| 1 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | +1638 | 9.4k | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、... |
-| 2 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | +1501 | 38.7k | ARTEX: AI autonomous penetration test... |
-| 3 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | JavaScript | +1418 | 86.0k | A coding-agent skill for multi-phase ... |
-| 4 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +1273 | 37.5k | Free, local plugin that keeps tool ou... |
-| 5 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | JavaScript | +1110 | 210.1k | Makes your AI agent think like the la... |
-| 6 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | +926 | 23.7k | AI agents that work in your chats - 让... |
-| 7 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust | +648 | 5.8k | A GPU-accelerated, open-source UI fra... |
-| 8 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | +608 | 93.3k | Open-source real-time global intellig... |
-| 9 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +336 | 270.9k | The agent that grows with you |
-| 10 | [weave-os/router](https://github.com/weave-os/router) | Go | +293 | 6.2k | Model router for agentic systems. Rou... |
+| 1 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | +1651 | 11.0k | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、... |
+| 2 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | JavaScript | +1323 | 211.4k | Makes your AI agent think like the la... |
+| 3 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +1067 | 38.5k | Free, local plugin that keeps tool ou... |
+| 4 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | JavaScript | +835 | 86.7k | A coding-agent skill for multi-phase ... |
+| 5 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | +606 | 93.9k | Open-source real-time global intellig... |
+| 6 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +579 | 271.4k | The agent that grows with you |
+| 7 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Rust | +193 | 40.0k | Hundreds of models & providers. One c... |
+| 8 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | Go | +169 | 3.9k | Open-source, self-hosted customer sup... |
+| 9 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | TypeScript | +78 | 53.2k | Shannon is an AI pentester for web ap... |
+| 10 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | Python | +65 | 48.9k | Kronos: A Foundation Model for the La... |
 
 
 [查看完整每日榜单 →](daily/)
@@ -31,16 +31,16 @@ title: GitHub TopStar
 
 | # | 项目 | 语言 | 今日 Star | 简介 |
 |---|------|------|----------|------|
-| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +1273 | Free, local plugin that keeps tool ou... |
-| 2 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust | +648 | A GPU-accelerated, open-source UI fra... |
-| 3 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | +926 | AI agents that work in your chats - 让... |
-| 4 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | +1501 | ARTEX: AI autonomous penetration test... |
-| 5 | [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | Lua | +108 |  |
-| 6 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | JavaScript | +1418 | A coding-agent skill for multi-phase ... |
-| 7 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | +608 | Open-source real-time global intellig... |
-| 8 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | TypeScript | +223 | The open, self-hostable alternative t... |
-| 9 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +336 | The agent that grows with you |
-| 10 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | JavaScript | +1110 | Makes your AI agent think like the la... |
+| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +1067 | Free, local plugin that keeps tool ou... |
+| 2 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | JavaScript | +1323 | Makes your AI agent think like the la... |
+| 3 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | JavaScript | +835 | A coding-agent skill for multi-phase ... |
+| 4 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | +1651 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、... |
+| 5 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | +606 | Open-source real-time global intellig... |
+| 6 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | TypeScript | +78 | Shannon is an AI pentester for web ap... |
+| 7 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Rust | +193 | Hundreds of models & providers. One c... |
+| 8 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +579 | The agent that grows with you |
+| 9 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | Python | +65 | Kronos: A Foundation Model for the La... |
+| 10 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | Python | +27 | Private AI agents for highly regulate... |
 
 
 [查看更多 →](trending/)
