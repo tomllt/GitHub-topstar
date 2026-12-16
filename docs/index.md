@@ -5,22 +5,22 @@ title: GitHub TopStar
 
 # GitHub TopStar 排行榜
 
-> 最后更新: 2026-12-15 20:19 UTC
+> 最后更新: 2026-12-16 12:23 UTC
 
 ## 今日 Star 飙升 TOP 10
 
 | # | 项目 | 语言 | 今日 Star | 总 Star | 简介 |
 |---|------|------|----------|---------|------|
-| 1 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | +3188 | 106.4k | Open-source AI video editor: edit you... |
-| 2 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | +2655 | 17.2k | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、... |
-| 3 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +1689 | 15.6k | Autonomous Hacking Agent for Red Team |
-| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | +1215 | 13.8k | Minecraft 26.3 rewritten in Rust. |
-| 5 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +970 | 41.1k | Free, local plugin that keeps tool ou... |
-| 6 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +904 | 348.1k | Skills for Real Engineers. Straight f... |
-| 7 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +671 | 272.9k | The agent that grows with you |
-| 8 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +616 | 1.7k | A fast, native Microsoft Teams chat c... |
-| 9 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +589 | 338.4k | An agentic skills framework & softwar... |
-| 10 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +232 | 9.1k | OpenAI Plugins |
+| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +2615 | 17.2k | Autonomous Hacking Agent for Red Team |
+| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | +2126 | 107.8k | Open-source AI video editor: edit you... |
+| 3 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1313 | 349.0k | Skills for Real Engineers. Straight f... |
+| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | +1040 | 14.5k | Minecraft 26.3 rewritten in Rust. |
+| 5 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +830 | 2.2k | A fast, native Microsoft Teams chat c... |
+| 6 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +621 | 9.5k | OpenAI Plugins |
+| 7 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | +521 | 1.7k | An open-source IDE for C# and .NET, b... |
+| 8 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | Python | +170 | 10.7k |  |
+| 9 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +160 | 70.7k | from vibe coding to agentic engineeri... |
+| 10 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Go | +48 | 40.3k | Find vulnerabilities, misconfiguratio... |
 
 
 [查看完整每日榜单 →](daily/)
@@ -31,16 +31,16 @@ title: GitHub TopStar
 
 | # | 项目 | 语言 | 今日 Star | 简介 |
 |---|------|------|----------|------|
-| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +1689 | Autonomous Hacking Agent for Red Team |
-| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | +3188 | Open-source AI video editor: edit you... |
-| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +671 | The agent that grows with you |
-| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | +1215 | Minecraft 26.3 rewritten in Rust. |
-| 5 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | +2655 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、... |
-| 6 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +589 | An agentic skills framework & softwar... |
-| 7 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +970 | Free, local plugin that keeps tool ou... |
-| 8 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | Python | +109 | Kronos: A Foundation Model for the La... |
-| 9 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +904 | Skills for Real Engineers. Straight f... |
-| 10 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +616 | A fast, native Microsoft Teams chat c... |
+| 1 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +621 | OpenAI Plugins |
+| 2 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +830 | A fast, native Microsoft Teams chat c... |
+| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | +2126 | Open-source AI video editor: edit you... |
+| 4 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +160 | from vibe coding to agentic engineeri... |
+| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1313 | Skills for Real Engineers. Straight f... |
+| 6 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +2615 | Autonomous Hacking Agent for Red Team |
+| 7 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | +521 | An open-source IDE for C# and .NET, b... |
+| 8 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | +1040 | Minecraft 26.3 rewritten in Rust. |
+| 9 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | Python | +170 |  |
+| 10 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Python | +6 | Community maintained hardware plugin ... |
 
 
 [查看更多 →](trending/)
