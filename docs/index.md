@@ -5,22 +5,22 @@ title: GitHub TopStar
 
 # GitHub TopStar 排行榜
 
-> 最后更新: 2026-12-17 07:11 UTC
+> 最后更新: 2026-12-18 06:35 UTC
 
 ## 今日 Star 飙升 TOP 10
 
 | # | 项目 | 语言 | 今日 Star | 总 Star | 简介 |
 |---|------|------|----------|---------|------|
-| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +2614 | 18.3k | Autonomous Hacking Agent for Red Team |
-| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | +2118 | 109.0k | Open-source AI video editor: edit you... |
-| 3 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1313 | 350.0k | Skills for Real Engineers. Straight f... |
-| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | +1040 | 15.0k | Minecraft 26.3 rewritten in Rust. |
-| 5 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +825 | 2.7k | A fast, native Microsoft Teams chat c... |
-| 6 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +753 | 71.6k | from vibe coding to agentic engineeri... |
-| 7 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +620 | 10.4k | OpenAI Plugins |
-| 8 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | +523 | 2.0k | An open-source IDE for C# and .NET, b... |
-| 9 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | Python | +173 | 11.0k |  |
-| 10 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Go | +48 | 40.6k | Find vulnerabilities, misconfiguratio... |
+| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +1419 | 19.4k | Autonomous Hacking Agent for Red Team |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1347 | 351.1k | Skills for Real Engineers. Straight f... |
+| 3 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +1265 | 72.8k | from vibe coding to agentic engineeri... |
+| 4 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +1248 | 11.5k | OpenAI Plugins |
+| 5 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +670 | 3.1k | A fast, native Microsoft Teams chat c... |
+| 6 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +571 | 339.9k | An agentic skills framework & softwar... |
+| 7 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | +386 | 2.2k | A free, open-source IDE for C# and .N... |
+| 8 | [gofiber/fiber](https://github.com/gofiber/fiber) | Go | +385 | 41.0k | ⚡️ Express inspired web framework wri... |
+| 9 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Go | +369 | 40.9k | Find vulnerabilities, misconfiguratio... |
+| 10 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | +265 | 6.2k | Skills for the Gemini API, SDK and mo... |
 
 
 [查看完整每日榜单 →](daily/)
@@ -31,16 +31,16 @@ title: GitHub TopStar
 
 | # | 项目 | 语言 | 今日 Star | 简介 |
 |---|------|------|----------|------|
-| 1 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +620 | OpenAI Plugins |
-| 2 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +825 | A fast, native Microsoft Teams chat c... |
-| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | +2118 | Open-source AI video editor: edit you... |
-| 4 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +753 | from vibe coding to agentic engineeri... |
-| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1313 | Skills for Real Engineers. Straight f... |
-| 6 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +2614 | Autonomous Hacking Agent for Red Team |
-| 7 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | +523 | An open-source IDE for C# and .NET, b... |
-| 8 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | +1040 | Minecraft 26.3 rewritten in Rust. |
-| 9 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | Python | +173 |  |
-| 10 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Python | +6 | Community maintained hardware plugin ... |
+| 1 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +1248 | OpenAI Plugins |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1347 | Skills for Real Engineers. Straight f... |
+| 3 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +1265 | from vibe coding to agentic engineeri... |
+| 4 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | +265 | Skills for the Gemini API, SDK and mo... |
+| 5 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +670 | A fast, native Microsoft Teams chat c... |
+| 6 | [gofiber/fiber](https://github.com/gofiber/fiber) | Go | +385 | ⚡️ Express inspired web framework wri... |
+| 7 | [commaai/openpilot](https://github.com/commaai/openpilot) | Python | +218 | openpilot is an operating system for ... |
+| 8 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Go | +369 | Find vulnerabilities, misconfiguratio... |
+| 9 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | +386 | A free, open-source IDE for C# and .N... |
+| 10 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +1419 | Autonomous Hacking Agent for Red Team |
 
 
 [查看更多 →](trending/)
