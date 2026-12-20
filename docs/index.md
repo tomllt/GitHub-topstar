@@ -5,22 +5,22 @@ title: GitHub TopStar
 
 # GitHub TopStar 排行榜
 
-> 最后更新: 2026-12-19 06:13 UTC
+> 最后更新: 2026-12-20 06:13 UTC
 
 ## 今日 Star 飙升 TOP 10
 
 | # | 项目 | 语言 | 今日 Star | 总 Star | 简介 |
 |---|------|------|----------|---------|------|
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1243 | 352.3k | Skills for Real Engineers. Straight f... |
-| 2 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +1184 | 73.7k | from vibe coding to agentic engineeri... |
-| 3 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +1136 | 12.1k | OpenAI Plugins |
-| 4 | [commaai/openpilot](https://github.com/commaai/openpilot) | Python | +719 | 65.9k | openpilot is an operating system for ... |
-| 5 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | +718 | 6.7k | Skills for the Gemini API, SDK and mo... |
-| 6 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +712 | 340.5k | An agentic skills framework & softwar... |
-| 7 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +677 | 4.3k | Cinematic launch films and motion des... |
-| 8 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Go | +323 | 41.1k | Find vulnerabilities, misconfiguratio... |
-| 9 | [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) | Java | +68 | 4.1k | Open, Multi-modal Catalog for Data & AI |
-| 10 | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | Python | +38 | 3.9k | PhysicsNeMo is an open-source framewo... |
+| 1 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1319 | 5.6k | Cinematic launch films and motion des... |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1170 | 353.2k | Skills for Real Engineers. Straight f... |
+| 3 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | +595 | 11.2k | Open-source, local-first AI notepad f... |
+| 4 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | +464 | 7.2k | Skills for the Gemini API, SDK and mo... |
+| 5 | [commaai/openpilot](https://github.com/commaai/openpilot) | Python | +382 | 66.3k | openpilot is an operating system for ... |
+| 6 | [google/GNM](https://github.com/google/GNM) | Python | +351 | 3.2k | An open ecosystem of parametric human... |
+| 7 | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | Python | +304 | 4.2k | PhysicsNeMo is an open-source framewo... |
+| 8 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | Python | +299 | 15.8k | HexStrike AI MCP Agents is an advance... |
+| 9 | [immich-app/immich](https://github.com/immich-app/immich) | TypeScript | +165 | 122.4k | High performance self-hosted photo an... |
+| 10 | [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) | Swift | +128 | 15.0k | Build your own 'AirTags' 🏷 today! Fra... |
 
 
 [查看完整每日榜单 →](daily/)
@@ -31,16 +31,16 @@ title: GitHub TopStar
 
 | # | 项目 | 语言 | 今日 Star | 简介 |
 |---|------|------|----------|------|
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1243 | Skills for Real Engineers. Straight f... |
-| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +677 | Cinematic launch films and motion des... |
-| 3 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +1136 | OpenAI Plugins |
-| 4 | [php/php-src](https://github.com/php/php-src) | C | +24 | The PHP Interpreter |
-| 5 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | +718 | Skills for the Gemini API, SDK and mo... |
-| 6 | [commaai/openpilot](https://github.com/commaai/openpilot) | Python | +719 | openpilot is an operating system for ... |
-| 7 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +1184 | from vibe coding to agentic engineeri... |
-| 8 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +712 | An agentic skills framework & softwar... |
-| 9 | [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) | Java | +68 | Open, Multi-modal Catalog for Data & AI |
-| 10 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | +24 | Open-source, local-first AI notepad f... |
+| 1 | [google/GNM](https://github.com/google/GNM) | Python | +351 | An open ecosystem of parametric human... |
+| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1319 | Cinematic launch films and motion des... |
+| 3 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | +91 | 3,823+ reusable AI agent skills for C... |
+| 4 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | +21 | The open framework AI agents use to s... |
+| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1170 | Skills for Real Engineers. Straight f... |
+| 6 | [commaai/openpilot](https://github.com/commaai/openpilot) | Python | +382 | openpilot is an operating system for ... |
+| 7 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | +595 | Open-source, local-first AI notepad f... |
+| 8 | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | Python | +304 | PhysicsNeMo is an open-source framewo... |
+| 9 | [antirez/ds4](https://github.com/antirez/ds4) | C | +77 | DeepSeek 4 Flash and PRO local infere... |
+| 10 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | Python | +299 | HexStrike AI MCP Agents is an advance... |
 
 
 [查看更多 →](trending/)
