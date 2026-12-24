@@ -5,32 +5,32 @@ title: GitHub Trending
 
 # GitHub Trending 热门推荐
 
-> 更新时间: 2026-12-23 07:12 UTC
+> 更新时间: 2026-12-24 07:22 UTC
 
 ## 今日热门 (全语言)
 
 | 排名 | 项目 | 语言 | 今日 Star | 总 Star | 描述 |
 |------|------|------|-----------|---------|------|
-| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | +2518 | 9.5k | NVIDIA Open Computer Agent (NOCA): a computer-u... |
-| 2 | [google/GNM](https://github.com/google/GNM) | Python | +2312 | 8.5k | An open ecosystem of parametric human models an... |
-| 3 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | C++ | +568 | 12.3k | A high-performance distributed file system desi... |
-| 4 | [google/skills](https://github.com/google/skills) | Python | +117 | 26.9k | Agent Skills for Google products and technologies |
-| 5 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | +828 | 54.4k | 3,913+ reusable AI agent skills for Claude Code... |
-| 6 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Python | +838 | 42.7k | "Vibe-Trading: Your Personal Trading Agent" |
-| 7 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | Python | +1025 | 12.6k | the LLM vulnerability scanner |
-| 8 | [google-research/harness2](https://github.com/google-research/harness2) | Python | +510 | 32.6k |  |
-| 9 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | +63 | 60.1k | Secure, fast, efficient, battle-tested at Aliba... |
-| 10 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | +1089 | 5.2k | The #1 Open Source Pentest Harness |
-| 11 | [MengTo/Skills](https://github.com/MengTo/Skills) | HTML | +920 | 13.3k | Agent skills for designers and builders using C... |
-| 12 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | Rust | +338 | 23.8k | High performance coding agent harness written i... |
-| 13 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | JavaScript | +22 | 175.5k | The most popular HTML, CSS, and JavaScript fram... |
-| 14 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | +432 | 167.7k | An AI skill that provides design intelligence f... |
-| 15 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | +802 | 13.4k | Open-source, local-first AI notepad for private... |
-| 16 | [earendil-works/pi](https://github.com/earendil-works/pi) | TypeScript | +321 | 128.7k | AI agent toolkit: unified LLM API, agent loop, ... |
-| 17 | [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | HTML | +127 | 7.6k | UI motion agent, a library of 43+ crafted trans... |
-| 18 | [vitejs/vite](https://github.com/vitejs/vite) | TypeScript | +42 | 84.9k | Next generation frontend tooling. It's fast! |
-| 19 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1949 | 10.8k | Cinematic launch films and motion design from c... |
-| 20 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | Python | +417 | 100.9k | real time face swap and one-click video deepfak... |
+| 1 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | Python | +14 | 29.8k | The open source AI engineering platform for age... |
+| 2 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | Python | +34 | 30.3k | Data validation using Python type hints |
+| 3 | [apache/kafka](https://github.com/apache/kafka) | Java | +17 | 34.5k | Apache Kafka - A distributed event streaming pl... |
+| 4 | [solidjs/solid](https://github.com/solidjs/solid) | TypeScript | +1 | 37.2k | A declarative, efficient, and flexible JavaScri... |
+| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | JavaScript | +24 | 90.3k | web development for the rest of us |
+| 6 | [golang/go](https://github.com/golang/go) | Go | +45 | 138.4k | The Go programming language |
+| 7 | [dmlc/xgboost](https://github.com/dmlc/xgboost) | C++ | +5 | 29.2k | Scalable, Portable and Distributed Gradient Boo... |
+| 8 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | Python | +55 | 99.5k | A high-throughput and memory-efficient inferenc... |
+| 9 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | +139 | 215.2k | Fair-code workflow automation platform with nat... |
+| 10 | [electron/electron](https://github.com/electron/electron) | C++ | +17 | 124.6k | Build cross-platform desktop apps with JavaScri... |
+| 11 | [eslint/eslint](https://github.com/eslint/eslint) | JavaScript | +4 | 27.8k | Find and fix problems in your JavaScript code. |
+| 12 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | Rust | +649 | 110.2k | π RuView turns commodity WiFi signals into real... |
+| 13 | [gohugoio/hugo](https://github.com/gohugoio/hugo) | Go | +14 | 91.0k | The world’s fastest framework for building webs... |
+| 14 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | +1249 | 168.9k | An AI skill that provides design intelligence f... |
+| 15 | [mongodb/mongo](https://github.com/mongodb/mongo) | C++ | +7 | 28.8k | The MongoDB Database |
+| 16 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | Java | +23 | 38.7k | Open Source Identity and Access Management For ... |
+| 17 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | +851 | 9.0k | Reverse engineer any website into a typed API c... |
+| 18 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | +2957 | 11.5k | NVIDIA Open Computer Agent (NOCA): a computer-u... |
+| 19 | [earendil-works/pi](https://github.com/earendil-works/pi) | TypeScript | +526 | 129.1k | AI agent toolkit: unified LLM API, agent loop, ... |
+| 20 | [appwrite/appwrite](https://github.com/appwrite/appwrite) | TypeScript | +34 | 59.3k | The open-source cloud for agents & devs. Includ... |
 
 
 ---
@@ -40,16 +40,16 @@ title: GitHub Trending
 
 | 排名 | 项目 | 今日 Star | 总 Star | 描述 |
 |------|------|-----------|---------|------|
-| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | +2518 | 9.5k | NVIDIA Open Computer Agent (NOCA): a computer-u... |
-| 2 | [google/GNM](https://github.com/google/GNM) | +2312 | 8.5k | An open ecosystem of parametric human models an... |
-| 3 | [google/skills](https://github.com/google/skills) | +117 | 26.9k | Agent Skills for Google products and technologies |
-| 4 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | +828 | 54.4k | 3,913+ reusable AI agent skills for Claude Code... |
-| 5 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | +838 | 42.7k | "Vibe-Trading: Your Personal Trading Agent" |
-| 6 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | +1025 | 12.7k | the LLM vulnerability scanner |
-| 7 | [google-research/harness2](https://github.com/google-research/harness2) | +510 | 32.6k |  |
-| 8 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | +432 | 167.7k | An AI skill that provides design intelligence f... |
-| 9 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | +417 | 100.9k | real time face swap and one-click video deepfak... |
-| 10 | [sirkirby/unifi-mcp](https://github.com/sirkirby/unifi-mcp) | +62 | 1.5k | MCP servers & Graph API for the UniFi suite of ... |
+| 1 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | +14 | 29.8k | The open source AI engineering platform for age... |
+| 2 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | +34 | 30.3k | Data validation using Python type hints |
+| 3 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | +55 | 99.5k | A high-throughput and memory-efficient inferenc... |
+| 4 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | +1249 | 168.9k | An AI skill that provides design intelligence f... |
+| 5 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | +851 | 9.0k | Reverse engineer any website into a typed API c... |
+| 6 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | +2957 | 11.5k | NVIDIA Open Computer Agent (NOCA): a computer-u... |
+| 7 | [huggingface/transformers](https://github.com/huggingface/transformers) | +59 | 170.2k | 🤗 Transformers: the model-definition framework ... |
+| 8 | [streamlit/streamlit](https://github.com/streamlit/streamlit) | +29 | 46.9k | Streamlit — The agent-native framework for data... |
+| 9 | [google/GNM](https://github.com/google/GNM) | +1035 | 9.1k | An open ecosystem of parametric human models an... |
+| 10 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | +546 | 54.8k | 3,925+ reusable AI agent skills for Claude Code... |
 
 
 ---
@@ -59,16 +59,16 @@ title: GitHub Trending
 
 | 排名 | 项目 | 今日 Star | 总 Star | 描述 |
 |------|------|-----------|---------|------|
-| 1 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | +22 | 175.5k | The most popular HTML, CSS, and JavaScript fram... |
-| 2 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +593 | 327.0k | The agent harness performance optimization syst... |
-| 3 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | +224 | 1.4k | The open framework AI agents use to share knowl... |
-| 4 | [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) | +26 | 36.1k | Use Codex from Claude Code to review code or de... |
-| 5 | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | +340 | 32.7k | An agent skill for creating detailed, interacti... |
-| 6 | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) | +143 | 7.6k | All your computers and your phone/iPhone, worki... |
-| 7 | [bohr109/cs329z-learning-notes](https://github.com/bohr109/cs329z-learning-notes) | +33 | 835 | Unofficial community study wiki for Stanford's ... |
-| 8 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | +57 | 90.3k | web development for the rest of us |
-| 9 | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | +222 | 29.4k | The fastest browser for AI agents to run browse... |
-| 10 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | +192 | 122.2k | JavaScript 3D Library. |
+| 1 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | +24 | 90.3k | web development for the rest of us |
+| 2 | [eslint/eslint](https://github.com/eslint/eslint) | +4 | 27.8k | Find and fix problems in your JavaScript code. |
+| 3 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | +150 | 122.4k | JavaScript 3D Library. |
+| 4 | [axios/axios](https://github.com/axios/axios) | +22 | 109.5k | Promise based HTTP client for the browser and n... |
+| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +685 | 327.6k | The agent harness performance optimization syst... |
+| 6 | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | +251 | 32.9k | An agent skill for creating detailed, interacti... |
+| 7 | [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | +39 | 95.9k | A fancy self-hosted monitoring tool |
+| 8 | [vercel/next.js](https://github.com/vercel/next.js) | +36 | 144.0k | The React Framework |
+| 9 | [greensock/GSAP](https://github.com/greensock/GSAP) | +71 | 32.9k | GSAP (GreenSock Animation Platform): high-perfo... |
+| 10 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | +276 | 68.2k | Marketing skills for Claude Code and AI agents.... |
 
 
 ---
@@ -78,16 +78,16 @@ title: GitHub Trending
 
 | 排名 | 项目 | 今日 Star | 总 Star | 描述 |
 |------|------|-----------|---------|------|
-| 1 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | +1089 | 5.2k | The #1 Open Source Pentest Harness |
-| 2 | [earendil-works/pi](https://github.com/earendil-works/pi) | +321 | 128.7k | AI agent toolkit: unified LLM API, agent loop, ... |
-| 3 | [vitejs/vite](https://github.com/vitejs/vite) | +42 | 84.9k | Next generation frontend tooling. It's fast! |
-| 4 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | +1949 | 10.8k | Cinematic launch films and motion design from c... |
-| 5 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | +1015 | 24.6k | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订... |
-| 6 | [immich-app/immich](https://github.com/immich-app/immich) | +210 | 123.7k | High performance self-hosted photo and video ma... |
-| 7 | [tianma-if/edgeever](https://github.com/tianma-if/edgeever) | +33 | 4.6k | AI-native note-taking app & Notion/Obsidian/Eve... |
-| 8 | [elie222/rakazo](https://github.com/elie222/rakazo) | +101 | 12.4k | Open-source Grok Bot alternative. Choose your o... |
-| 9 | [chatfire-AI/huobao-drama](https://github.com/chatfire-AI/huobao-drama) | +21 | 18.6k | 🎬 火宝短剧 - 基于AI的一站式短剧生成平台 《一句话生成完整短剧，从剧本到成片全自动化》 ... |
-| 10 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | +142 | 44.7k | The open agent skills tool - npx skills |
+| 1 | [solidjs/solid](https://github.com/solidjs/solid) | +1 | 37.2k | A declarative, efficient, and flexible JavaScri... |
+| 2 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | +139 | 215.2k | Fair-code workflow automation platform with nat... |
+| 3 | [earendil-works/pi](https://github.com/earendil-works/pi) | +526 | 129.1k | AI agent toolkit: unified LLM API, agent loop, ... |
+| 4 | [appwrite/appwrite](https://github.com/appwrite/appwrite) | +34 | 59.3k | The open-source cloud for agents & devs. Includ... |
+| 5 | [storybookjs/storybook](https://github.com/storybookjs/storybook) | +14 | 92.1k | Storybook is the industry standard workshop for... |
+| 6 | [outline/outline](https://github.com/outline/outline) | +15 | 41.7k | The fastest knowledge base for growing teams. B... |
+| 7 | [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) | +13 | 30.5k | Jitsi Meet - Secure, Simple and Scalable Video ... |
+| 8 | [nrwl/nx](https://github.com/nrwl/nx) | +0 | 29.5k | The Monorepo Platform that amplifies both devel... |
+| 9 | [nocodb/nocodb](https://github.com/nocodb/nocodb) | +8 | 65.8k | 🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative |
+| 10 | [directus/directus](https://github.com/directus/directus) | +138 | 39.4k | The flexible backend for all your projects 🐰 Tu... |
 
 
 ---
@@ -97,16 +97,16 @@ title: GitHub Trending
 
 | 排名 | 项目 | 今日 Star | 总 Star | 描述 |
 |------|------|-----------|---------|------|
-| 1 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | +63 | 60.1k | Secure, fast, efficient, battle-tested at Aliba... |
-| 2 | [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) | +48 | 10.2k | Building 70 Projects ranging from beginner to a... |
-| 3 | [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) | +290 | 1.9k | Open firmware for Amazon Echo Shows, the Echo S... |
-| 4 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | +1076 | 50.1k | ARTEX: AI autonomous penetration testing system... |
-| 5 | [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | +61 | 39.9k | Open-source LLM knowledge platform: turn raw do... |
-| 6 | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | +92 | 54.0k | Open-source AI gateway. Self-hosted LLM gateway... |
-| 7 | [Christ9038/Ydisks-Xianyu-Helper](https://github.com/Christ9038/Ydisks-Xianyu-Helper) | +59 | 3.0k | 闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建 |
-| 8 | [aoci-spec/aoci-code](https://github.com/aoci-spec/aoci-code) | +15 | 3.4k | A persistent, Git-versioned map of your whole c... |
-| 9 | [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | +63 | 61.2k | Wrap Antigravity, ChatGPT Codex, Claude Code, G... |
-| 10 | [semaphoreui/semaphore](https://github.com/semaphoreui/semaphore) | +14 | 14.6k | Modern UI and powerful API for Ansible, Terrafo... |
+| 1 | [golang/go](https://github.com/golang/go) | +45 | 138.4k | The Go programming language |
+| 2 | [gohugoio/hugo](https://github.com/gohugoio/hugo) | +14 | 91.0k | The world’s fastest framework for building webs... |
+| 3 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | +414 | 60.5k | Secure, fast, efficient, battle-tested at Aliba... |
+| 4 | [evanw/esbuild](https://github.com/evanw/esbuild) | +4 | 40.4k | An extremely fast bundler for the web |
+| 5 | [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) | +4 | 23.6k | CNCF Jaeger, a Distributed Tracing Platform |
+| 6 | [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) | +16 | 46.2k | A powerful little TUI framework 🏗 |
+| 7 | [helm/helm](https://github.com/helm/helm) | +2 | 30.8k | The Kubernetes Package Manager |
+| 8 | [goharbor/harbor](https://github.com/goharbor/harbor) | +4 | 30.3k | Harbor is a CNCF graduated open-source containe... |
+| 9 | [moby/moby](https://github.com/moby/moby) | +25 | 72.5k | The Moby Project - a collaborative project for ... |
+| 10 | [grafana/grafana](https://github.com/grafana/grafana) | +27 | 78.6k | The open and composable observability and data ... |
 
 
 ---
@@ -116,16 +116,16 @@ title: GitHub Trending
 
 | 排名 | 项目 | 今日 Star | 总 Star | 描述 |
 |------|------|-----------|---------|------|
-| 1 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | +338 | 23.8k | High performance coding agent harness written i... |
-| 2 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | +802 | 13.4k | Open-source, local-first AI notepad for private... |
-| 3 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | +1367 | 109.8k | π RuView turns commodity WiFi signals into real... |
-| 4 | [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) | +91 | 73.1k | Unofficial Bitwarden compatible server written ... |
-| 5 | [ZSeven-W/op-studio](https://github.com/ZSeven-W/op-studio) | +57 | 7.9k | OP Studio (formerly OpenPencil) is an open-sour... |
-| 6 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | +468 | 129.9k | The design vocabulary for your coding agent. St... |
-| 7 | [trycua/cua](https://github.com/trycua/cua) | +132 | 36.9k | Scale computer-use 2.0 with open-source drivers... |
-| 8 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | +1934 | 33.4k | 现代 Windows 任务管理器 · A modern task manager for Wi... |
-| 9 | [ardia-browser/ardia](https://github.com/ardia-browser/ardia) | +273 | 5.7k | Free, open-source Chromium browser with Arc's s... |
-| 10 | [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) | +321 | 6.1k | Fast, native YouTube Music desktop app for Wind... |
+| 1 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | +649 | 110.2k | π RuView turns commodity WiFi signals into real... |
+| 2 | [ardia-browser/ardia](https://github.com/ardia-browser/ardia) | +246 | 5.9k | Free, open-source Chromium browser with Arc's s... |
+| 3 | [tokio-rs/tokio](https://github.com/tokio-rs/tokio) | +36 | 34.2k | A runtime for writing reliable asynchronous app... |
+| 4 | [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) | +82 | 73.2k | Unofficial Bitwarden compatible server written ... |
+| 5 | [rust-lang/rust](https://github.com/rust-lang/rust) | +111 | 122.0k | Empowering everyone to build reliable and effic... |
+| 6 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | +640 | 13.9k | Open-source, local-first AI notepad for private... |
+| 7 | [pnpm/pnpm](https://github.com/pnpm/pnpm) | +11 | 37.3k | Fast, disk space efficient package manager |
+| 8 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | +269 | 24.0k | High performance coding agent harness written i... |
+| 9 | [oven-sh/bun](https://github.com/oven-sh/bun) | +54 | 97.5k | Incredibly fast JavaScript runtime, bundler, te... |
+| 10 | [astral-sh/ruff](https://github.com/astral-sh/ruff) | +37 | 52.1k | An extremely fast Python linter and code format... |
 
 
 ---
@@ -136,16 +136,16 @@ title: GitHub Trending
 
 | 排名 | 项目 | 语言 | 本周 Star | 描述 |
 |------|------|------|-----------|------|
-| 1 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +8028 | Cinematic launch films and motion design from c... |
-| 2 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +3920 | OpenAI Plugins |
-| 3 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +5211 | from vibe coding to agentic engineering - pract... |
-| 4 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +7614 | Autonomous Hacking Agent for Red Team |
-| 5 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | C++ | +1383 | A high-performance distributed file system desi... |
-| 6 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +2253 | A fast, native Microsoft Teams chat client. |
-| 7 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Rust | +11708 | 现代 Windows 任务管理器 · A modern task manager for Wi... |
-| 8 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | +2379 | Skills for the Gemini API, SDK and model/agent ... |
-| 9 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | +7768 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订... |
-| 10 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | +2823 | Open-source, local-first AI notepad for private... |
+| 1 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +9219 | Cinematic launch films and motion design from c... |
+| 2 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +3459 | OpenAI Plugins |
+| 3 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +4733 | from vibe coding to agentic engineering - pract... |
+| 4 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | C++ | +1847 | A high-performance distributed file system desi... |
+| 5 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | +3416 | Open-source, local-first AI notepad for private... |
+| 6 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | +2498 | Skills for the Gemini API, SDK and model/agent ... |
+| 7 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +5794 | Autonomous Hacking Agent for Red Team |
+| 8 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Rust | +11651 | 现代 Windows 任务管理器 · A modern task manager for Wi... |
+| 9 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | +2748 | Reverse engineer any website into a typed API c... |
+| 10 | [commaai/openpilot](https://github.com/commaai/openpilot) | Python | +1937 | openpilot is an operating system for robotics. ... |
 
 
 ---
@@ -154,13 +154,13 @@ title: GitHub Trending
 
 | 排名 | 项目 | 语言 | 本月 Star | 描述 |
 |------|------|------|-----------|------|
-| 1 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | +34089 | ARTEX: AI autonomous penetration testing system... |
-| 2 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +4790 | OpenAI Plugins |
-| 3 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | +23986 | A Claude Code skill bundle for bug hunting and ... |
-| 4 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Python | +7277 | Training-free language model modification: Remo... |
-| 5 | [stablyai/orca](https://github.com/stablyai/orca) | TypeScript | +72467 | Orca lets you run a fleet of bots with your own... |
-| 6 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Python | +14720 | The #1 agentic social search engine. AI agent s... |
-| 7 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | - | +16063 | A collection of DESIGN.md files analysis by pop... |
-| 8 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | TypeScript | +38900 | The best way to control Claude Code, Codex and ... |
-| 9 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +9706 | Free, local plugin that keeps tool output out o... |
-| 10 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +8970 | Cursor plugin specification and official plugins |
+| 1 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | +33801 | ARTEX: AI autonomous penetration testing system... |
+| 2 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +4867 | OpenAI Plugins |
+| 3 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Python | +7204 | Training-free language model modification: Remo... |
+| 4 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | +22094 | A Claude Code skill bundle for bug hunting and ... |
+| 5 | [stablyai/orca](https://github.com/stablyai/orca) | TypeScript | +74100 | Orca lets you run a fleet of bots with your own... |
+| 6 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Python | +14246 | The #1 agentic social search engine. AI agent s... |
+| 7 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | - | +16540 | A collection of DESIGN.md files analysis by pop... |
+| 8 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | +3336 | Skills for the Gemini API, SDK and model/agent ... |
+| 9 | [MengTo/Skills](https://github.com/MengTo/Skills) | HTML | +5386 | Agent skills for designers and builders using C... |
+| 10 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +9936 | Free, local plugin that keeps tool output out o... |

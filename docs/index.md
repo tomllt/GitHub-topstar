@@ -5,22 +5,22 @@ title: GitHub TopStar
 
 # GitHub TopStar 排行榜
 
-> 最后更新: 2026-12-23 07:12 UTC
+> 最后更新: 2026-12-24 07:22 UTC
 
 ## 今日 Star 飙升 TOP 10
 
 | # | 项目 | 语言 | 今日 Star | 总 Star | 简介 |
 |---|------|------|----------|---------|------|
-| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | +2518 | 9.5k | NVIDIA Open Computer Agent (NOCA): a ... |
-| 2 | [google/GNM](https://github.com/google/GNM) | Python | +2312 | 8.5k | An open ecosystem of parametric human... |
-| 3 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1949 | 10.8k | Cinematic launch films and motion des... |
-| 4 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | +1089 | 5.2k | The #1 Open Source Pentest Harness |
-| 5 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | Python | +1025 | 12.6k | the LLM vulnerability scanner |
-| 6 | [MengTo/Skills](https://github.com/MengTo/Skills) | HTML | +920 | 13.3k | Agent skills for designers and builde... |
-| 7 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Python | +838 | 42.7k | "Vibe-Trading: Your Personal Trading ... |
-| 8 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | +828 | 54.4k | 3,913+ reusable AI agent skills for C... |
-| 9 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | +802 | 13.4k | Open-source, local-first AI notepad f... |
-| 10 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | C++ | +568 | 12.3k | A high-performance distributed file s... |
+| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | +2957 | 11.5k | NVIDIA Open Computer Agent (NOCA): a ... |
+| 2 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | +1249 | 168.9k | An AI skill that provides design inte... |
+| 3 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | +851 | 9.0k | Reverse engineer any website into a t... |
+| 4 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | Rust | +649 | 110.2k | π RuView turns commodity WiFi signals... |
+| 5 | [earendil-works/pi](https://github.com/earendil-works/pi) | TypeScript | +526 | 129.1k | AI agent toolkit: unified LLM API, ag... |
+| 6 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | +414 | 60.5k | Secure, fast, efficient, battle-teste... |
+| 7 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | JavaScript | +150 | 122.4k | JavaScript 3D Library. |
+| 8 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | +139 | 215.2k | Fair-code workflow automation platfor... |
+| 9 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | Python | +55 | 99.5k | A high-throughput and memory-efficien... |
+| 10 | [golang/go](https://github.com/golang/go) | Go | +45 | 138.4k | The Go programming language |
 
 
 [查看完整每日榜单 →](daily/)
@@ -31,16 +31,16 @@ title: GitHub TopStar
 
 | # | 项目 | 语言 | 今日 Star | 简介 |
 |---|------|------|----------|------|
-| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | +2518 | NVIDIA Open Computer Agent (NOCA): a ... |
-| 2 | [google/GNM](https://github.com/google/GNM) | Python | +2312 | An open ecosystem of parametric human... |
-| 3 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | C++ | +568 | A high-performance distributed file s... |
-| 4 | [google/skills](https://github.com/google/skills) | Python | +117 | Agent Skills for Google products and ... |
-| 5 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | +828 | 3,913+ reusable AI agent skills for C... |
-| 6 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Python | +838 | "Vibe-Trading: Your Personal Trading ... |
-| 7 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | Python | +1025 | the LLM vulnerability scanner |
-| 8 | [google-research/harness2](https://github.com/google-research/harness2) | Python | +510 |  |
-| 9 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | +63 | Secure, fast, efficient, battle-teste... |
-| 10 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | +1089 | The #1 Open Source Pentest Harness |
+| 1 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | Python | +14 | The open source AI engineering platfo... |
+| 2 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | Python | +34 | Data validation using Python type hints |
+| 3 | [apache/kafka](https://github.com/apache/kafka) | Java | +17 | Apache Kafka - A distributed event st... |
+| 4 | [solidjs/solid](https://github.com/solidjs/solid) | TypeScript | +1 | A declarative, efficient, and flexibl... |
+| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | JavaScript | +24 | web development for the rest of us |
+| 6 | [golang/go](https://github.com/golang/go) | Go | +45 | The Go programming language |
+| 7 | [dmlc/xgboost](https://github.com/dmlc/xgboost) | C++ | +5 | Scalable, Portable and Distributed Gr... |
+| 8 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | Python | +55 | A high-throughput and memory-efficien... |
+| 9 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | +139 | Fair-code workflow automation platfor... |
+| 10 | [electron/electron](https://github.com/electron/electron) | C++ | +17 | Build cross-platform desktop apps wit... |
 
 
 [查看更多 →](trending/)
